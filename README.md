@@ -26,6 +26,14 @@ A Shopify template app that lets you embed an AI-powered chat widget on your sto
 - `Show me my recent orders` > will use the `get_most_recent_order_status` MCP tool.
 - `Can you give me more details about order Id 1` > will use the `get_order_status` MCP tool.
 
+### Cooking assistant demo (LangGraph)
+- Run a standalone cooking-tools demo: `npm run demo:cooking -- "tomato pasta" "large pot" "strainer"`
+- What it does:
+  - Chief Cook: infers a short recipe summary + required tools.
+  - Product Manager: checks availability (mock inventory) and suggests substitutes.
+  - Main assistant: reports what you have, what you still need, and any alternatives.
+- Output is printed to the console; swap in a real inventory lookup by passing `inventoryLookup` when calling `runCookingGraph` in code.
+
 ## Architecture
 
 ### Components
